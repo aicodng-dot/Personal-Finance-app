@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Use the same colors as Light mode but mapped to dark semantic names -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark Mode: Background is Dark (#121212) -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <!-- Dark Mode: Text is White -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+
+    <color name="income_green">#00C853</color>
+    <color name="expense_red">#FF5252</color>
+    <color name="brand_blue">#2962FF</color>
+    <color name="brand_blue_dark">#153591</color>
+    <color name="brand_yellow">#FFD600</color>
+    <color name="pill_background">#2C2C2C</color>
+</resources>
